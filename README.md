@@ -57,7 +57,7 @@
 </tr>
 <tr>
 <td align="center">
-<a href="https://adamettossain-dev.github.io/Spy_Game/"><img src="https://raw.githubusercontent.com/adamettossain-dev/adamettossain-dev/main/spy-game.svg" width="420" alt="Spy Game" /></a>
+<a href="https://borj-eddar.ai.studio/"><img src="https://raw.githubusercontent.com/adamettossain-dev/adamettossain-dev/main/spy-game.svg" width="420" alt="restaurant" /></a>
 </td>
 <td align="center">
 <a href="https://adamettossain-dev.github.io/movie-project/"><img src="https://raw.githubusercontent.com/adamettossain-dev/adamettossain-dev/main/movie-project.svg" width="420" alt="Movie Project" /></a>

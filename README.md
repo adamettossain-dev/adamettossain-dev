@@ -5,23 +5,18 @@
   <br/>
   <a href="https://adamettossain-dev.github.io/Portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-101d32?style=for-the-badge&logo=githubpages&logoColor=5eead4"/></a>
   <a href="https://www.linkedin.com/in/adam-ettossain-2291a7404"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:adamettossain@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-27364c?style=for-the-badge&logo=gmail&logoColor=f87171"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=adamtroncomm%40gmail.com"><img alt="Compose a message to Adam in Gmail" src="https://img.shields.io/badge/Gmail-27364c?style=for-the-badge&logo=gmail&logoColor=f87171"/></a>
 </div>
 
-## About me
+I'm Adam, a second-year **Digital Development** student at ISTA Hay Salam in Salé. I build tools I wish I'd had in class, like a Git practice lab and a step-by-step MongoDB guide. I also turned the streets of a Moroccan medina into a 3D browser game.
 
-I'm Adam, a second-year **Digital Development (Web Full Stack)** student at ISTA Hay Salam. I enjoy turning what I learn into practical websites, interactive learning experiences and creative browser games.
+**Open to a full stack internship** in Rabat or Salé. [Write to me in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=adamtroncomm%40gmail.com) or use [adamtroncomm@gmail.com](mailto:adamtroncomm@gmail.com).
 
-- Building with **React, Redux, Laravel, PHP, MySQL and MongoDB**.
-- Interested in REST APIs, database design, accessible interfaces and software development workflows.
-- Exploring Agile/Scrum, Git collaboration, CI/CD and cloud-native fundamentals.
-- Open to a Full Stack development internship in Morocco.
-
-## Featured projects
+## Selected work
 
 <a href="https://adamettossain-dev.github.io/subway-marocain/"><img src="./profile-v3/medina.svg" alt="Medina Rush — 3D Moroccan endless runner" width="100%"/></a>
 
-**Medina Rush** — a 3D browser game set in a Moroccan medina, featuring selectable characters, obstacles, collectibles, a day-to-night cycle and touch controls.
+**Medina Rush** · Pick Adam or Salma, jump between taxi roofs and dodge hanging rugs as the sun sets over the souk. Play with a keyboard or swipe on your phone.
 
 `JavaScript` · `Three.js` · `HTML` · `CSS`
 
@@ -31,13 +26,13 @@ I'm Adam, a second-year **Digital Development (Web Full Stack)** student at ISTA
 <tr>
 <td width="50%" valign="top">
 <a href="https://adamettossain-dev.github.io/R-sum--Git/"><img src="./profile-v3/git.svg" alt="GitPrep: interactive Git and GitHub revision platform" width="100%"/></a>
-<p><strong>GitPrep</strong> — A learning platform with 18 practical exercises, 2 mock assessments, 20 quiz questions, visual diagrams and progress tracking.</p>
+<p><strong>GitPrep</strong> · Practice Git with 18 labs, two mock exams and a 20-question quiz. Revisit mistakes and track progress locally.</p>
 <p><code>Git</code> <code>GitHub</code> <code>JavaScript</code></p>
 <p><a href="https://adamettossain-dev.github.io/R-sum--Git/">Live demo ↗</a> · <a href="https://github.com/adamettossain-dev/R-sum--Git">Repository</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://adamettossain-dev.github.io/MongoDb_NoSQL/"><img src="./profile-v3/mongo.svg" alt="MongoDB Guide: practical NoSQL learning resource" width="100%"/></a>
-<p><strong>MongoDB Guide</strong> — 21 learning sections with queries, CRUD, indexation, interactive aggregation diagrams and corrected exercises.</p>
+<p><strong>MongoDB Guide</strong> · Follow eight cars through an aggregation pipeline. Explore 21 sections on queries, CRUD and indexes.</p>
 <p><code>MongoDB</code> <code>NoSQL</code> <code>JavaScript</code></p>
 <p><a href="https://adamettossain-dev.github.io/MongoDb_NoSQL/">Live demo ↗</a> · <a href="https://github.com/adamettossain-dev/MongoDb_NoSQL">Repository</a></p>
 </td>
@@ -95,8 +90,8 @@ I'm Adam, a second-year **Digital Development (Web Full Stack)** student at ISTA
 
 <div align="center">
 
-**Always learning. Always building.**
+**Have a project or an internship in mind?**
 
-[Portfolio](https://adamettossain-dev.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/adam-ettossain-2291a7404) · [Email](mailto:adamettossain@gmail.com)
+[Portfolio](https://adamettossain-dev.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/adam-ettossain-2291a7404) · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=adamtroncomm%40gmail.com) · [Other mail apps](mailto:adamtroncomm@gmail.com)
 
 </div>
